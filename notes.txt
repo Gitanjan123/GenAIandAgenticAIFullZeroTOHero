@@ -1,0 +1,15 @@
+# write a function that reads notes.txt and 
+return the number of lines
+
+def count_lines()  --> Define a function
+count=0
+
+with open("notes.txt, "r")as file: - Opens the files in read mode
+
+for line in file:  --> Read the file line by line
+count+=1   --> increment the count every line
+
+
+return count    --> Return the total number of lines
+
+print(count_lines())
